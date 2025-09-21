@@ -1,4 +1,4 @@
-## Requerimiento 5: Elaborar un modelo de datos de acuerdo a los estándares de modelamiento para resolver un problema de baja complejidad.
+# **Requerimiento 5:** Elaborar un modelo de datos de acuerdo a los estándares de modelamiento para resolver un problema de baja complejidad.
 
 ### Crear un diagrama entidad-relación (ER) para representar el modelo de datos antes de implementarlo en una base de datos.
 

@@ -1,5 +1,5 @@
 # M5_Evaluación de portafolio
-Por Álvaro Ortega
+Por Álvaro Ortega Hamel
 
 ---
 
