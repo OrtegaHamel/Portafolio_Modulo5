@@ -3,7 +3,7 @@
 SELECT p.id_pedido, p.fecha_pedido, p.total
 FROM pedidos p
 JOIN clientes c ON p.id_cliente = c.id_cliente
-WHERE c.nombre = 'Juan Pérez';
+WHERE c.nombre = 'Carlos Pérez';
 
 -- Agrupación por cliente
 
